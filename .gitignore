@@ -346,8 +346,6 @@ coverage/
 # ===============================
 # Environment variables
 # ===============================
-.env
-.env.*
 !.env.example
 
 # ===============================
@@ -384,7 +382,6 @@ test-results/
 # ===============================
 # IDE / Editor
 # ===============================
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -406,3 +403,4 @@ Desktop.ini
 *.key
 *.crt
 *.local
+config.bat
